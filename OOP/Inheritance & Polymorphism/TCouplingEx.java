@@ -1,4 +1,4 @@
-//Tight Coupling example
+//Tight Coupling example1
 
 class Ram
 {
@@ -27,6 +27,10 @@ class Krushna
 	{
 		s.identity();
 	}
+	void event(Ghansham g)	//overloading
+	{
+		g.identity();
+	}
 }
 public class TCouplingEx
 {
@@ -35,5 +39,8 @@ public class TCouplingEx
 		Krushna k = new Krushna();
 		Sham s = new Sham();
 		k.event(s);
+		
+		Ghansham g = new Ghansham();
+		k.event(g);
 	}
 }
