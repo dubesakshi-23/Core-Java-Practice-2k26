@@ -1,4 +1,4 @@
-final class A // not inherited
+final class A // not inherited : because it is immutable(not changeable)
 {
 	void show(){
 		System.out.println("I am A show()");
