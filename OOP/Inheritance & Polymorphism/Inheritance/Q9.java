@@ -32,7 +32,7 @@ class PermanentEmployee extends Employee
         super(salary);
     }
 
-    double calculateBonus()
+    double calculateBonus()	//override
     {
         return salary * 0.25;   // 25% bonus
     }
@@ -45,7 +45,7 @@ class ContractEmployee extends Employee
         super(salary);
     }
 
-    double calculateBonus()
+    double calculateBonus() //override
     {
         return salary * 0.10;   // 10% bonus
     }
@@ -58,7 +58,7 @@ public class Q9
         Employee e1 = new PermanentEmployee(40000);
         Employee e2 = new ContractEmployee(40000);
 
-        System.out.println("Permanent Employee Bonus: " + e1.calculateBonus());
-        System.out.println("Contract Employee Bonus: " + e2.calculateBonus());
+        System.out.println("Permanent Employee Bonus: " + e1.calculateBonus()); //PermanentEmployee.calculateBonus()
+        System.out.println("Contract Employee Bonus: " + e2.calculateBonus());  //ContractEmployee.calculateBonus()
     }
 }
