@@ -1,5 +1,5 @@
 interface A{
-	//void show();
+	void show();
 	default void show(){
 		System.out.println("A show()");
 	}

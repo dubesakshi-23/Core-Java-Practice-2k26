@@ -3,7 +3,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 
 public class CustomPoolThreadExecutorDemo{
 	public static void main(String x[]){
-		int corePoolSize = 4;
+		int corePoolSize = 2;
 		int maximumPoolSize = 4;
 		long keepAliveTime = 5L;
 		TimeUnit unit = TimeUnit.SECONDS;

@@ -9,7 +9,7 @@ class Table
 			{
 				System.out.printf("%d X %d = %d\n",x,i,x*i);
 				if(i == 5){
-					wait(60000); //1min
+					wait(30000); //30sec
 				}
 				Thread.sleep(1000);
 			}

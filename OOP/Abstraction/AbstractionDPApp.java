@@ -2,7 +2,7 @@ abstract class Value
 {
 	Value()
 	{
-		super();
+		super(); //Object constructor get called
 	}
 	int a,b;
 	void setValue(int x,int y)

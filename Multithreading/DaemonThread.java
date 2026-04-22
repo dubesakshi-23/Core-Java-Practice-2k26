@@ -12,10 +12,10 @@ class MyThread extends Thread {
 public class DaemonThread {
     public static void main(String[] args) {
         MyThread t = new MyThread();
-        //t.setDaemon(false);  //Your thread is now a user thread (not daemon) if we make it true then it will become daemon thread
-        t.setDaemon(true);
+        t.setDaemon(false);  //Your thread is now a user thread (not daemon) if we make it true then it will become daemon thread
+        //t.setDaemon(true);
 		t.start();
 
-        System.out.println("Main thread finished");
+        System.out.println("Main thread finished"+t.isDaemon());
     }
 }

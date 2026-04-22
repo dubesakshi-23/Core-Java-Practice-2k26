@@ -32,12 +32,12 @@ public class DynamicPolyApp
 		v.setValue(4,6);
 		int res = v.getResult();	
 		System.out.println("Add : "+res);
-		System.out.println("HAshcode : "+System.identityHashCode(v));
+		System.out.println("HAshcode : "+System.identityHashCode(v));	//453523494
 		
 		v = new Mul();	//memo add=> 5000
 		v.setValue(3,4);
 		res = v.getResult();
 		System.out.println("Mul : "+res);
-		System.out.println("HAshcode : "+System.identityHashCode(v));
+		System.out.println("HAshcode : "+System.identityHashCode(v));	//1052967153
 	}
 }
